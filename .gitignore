@@ -1,0 +1,45 @@
+# Private / submission-only artefacts (not for the public repo)
+paper/
+paper.zip
+INASS/
+Response letter 2/
+response_letter*.md
+*.docx
+
+# Generated artefacts (regenerable from the scripts in this repo)
+figures/
+figer/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Editor / IDE
+.idea/
+.vscode/
+.claude/
+
+# Internal helper scripts used during the IJIES revision (not for publication)
+add_aead_section.py
+add_coi_authcontrib.py
+add_pseudocode.py
+rewrite_algorithm1.py
+rewrite_algorithm2.py
+editor_format_pass.py
+
+# Debug / audit logs
+*.log
+trace.txt
+trace.log
+audit*.log
+test_vector.log
+final_audit.log
+round2_audit.log
+
+# OS
+Thumbs.db
+.DS_Store

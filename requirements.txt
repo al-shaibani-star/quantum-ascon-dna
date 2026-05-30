@@ -1,0 +1,9 @@
+# Pinned versions used to produce the numbers in the paper.
+# The implementation also works on more recent point releases of the same
+# major versions; the lower bounds below are the minimums tested.
+numpy>=1.26,<3
+scipy>=1.12,<2
+scikit-learn>=1.4,<2
+Pillow>=10.2,<12
+matplotlib>=3.8,<4
+streamlit>=1.30,<2
