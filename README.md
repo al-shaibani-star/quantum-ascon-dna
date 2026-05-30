@@ -34,7 +34,7 @@ Ascon-128"* (IJIES, paper ID 20262569).
 
 ```bash
 # 1. Clone
-git clone https://github.com/al-shaibani/quantum-ascon-dna.git
+git clone https://github.com/al-shaibani-star/quantum-ascon-dna.git
 cd quantum-ascon-dna
 
 # 2. Create a virtual environment (optional but recommended)
